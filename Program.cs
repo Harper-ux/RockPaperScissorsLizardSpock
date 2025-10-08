@@ -1,4 +1,4 @@
-namespace RockPaperScissors
+namespace RPSLS
 {
     internal static class Program
     {
